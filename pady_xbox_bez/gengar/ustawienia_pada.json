@@ -1,0 +1,18 @@
+{
+ "kolory_przyciskow": {
+  "abxy": "#b15bcc",
+  "r_abxy": "#ffffff",
+  "dpad": "#b15bcc",
+  "r_dpad": "#ffffff",
+  "bump": "#b15bcc",
+  "r_bump": "#ffffff",
+  "trig": "#b15bcc",
+  "r_trig": "#ffffff",
+  "opt": "#b15bcc",
+  "r_opt": "#ffffff",
+  "stick": "#b15bcc",
+  "r_stick": "#ffffff",
+  "sym": "#ffffff",
+  "ring": "#ffffff"
+ }
+}
